@@ -31,4 +31,4 @@ Use the following steps to get basic confirmation that the infra repo is working
 1. Open a terminal in the forceteki-infra repo
 2. Run `aws sso login`. You should be directed to a browser page that will log you in.
 3. If you have run any previous CDK operations in the infra repo, delete the `cdk.out` folder if it exists
-4. Run `cdk synthesize ForcetekiInfraStack` in the infra repo. This operation can take quite a long time (10 - 20 minutes). Take note of roughly how long it runs for so you can be aware of what to expect when going into maintenance mode.
+4. Run `cdk synthesize ForcetekiInfraStack` in the infra repo. This operation can take quite a long time (10 - 20 minutes). Take note of roughly how long it runs for so you can be aware of what to expect for a real deployment.
