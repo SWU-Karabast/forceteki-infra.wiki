@@ -4,7 +4,7 @@ Doing deployments requires admin access on our AWS account, reach out to project
 
 The general process for deploying an update to the service is as follows:
 
-1. Review the AWS getting started guide and important resources
+1. Review the [[AWS Getting Started]] guide and [[AWS Resources Reference]]
 
 2. Set up tools and authorization for AWS on your machine
 
