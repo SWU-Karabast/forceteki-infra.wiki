@@ -18,7 +18,7 @@ Clone the [forceteki](https://github.com/SWU-Karabast/forceteki) and [forceteki-
 Run `npm install` in both repos if setting up for the first time.
 
 ## Enable SSO
-For security, we use single-sign-on (SSO) for the AWS CLI. This means that you must regularly log in with the `aws` command line tool before doing operations. To enable this feature, use the following steps:
+For security, we use single-sign-on (SSO) for the AWS CLI. This means that you must regularly log in with the `aws` command line tool before doing operations. To configure this on your local machine, use the following steps:
 
 1. Open [IAM Identity Center resource](https://us-east-1.console.aws.amazon.com/singlesignon/home?region=us-east-1#/instances/72236a446b95077c/dashboard). There is information in the "Settings Summary" pane that you will need in the next step.
 
