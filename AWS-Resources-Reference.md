@@ -17,7 +17,7 @@ This is a list of links to various important resources throughout our AWS subscr
 - [DynamoDB for User Data](https://us-east-1.console.aws.amazon.com/dynamodbv2/home?region=us-east-1#dashboard)
 
 ### Logging
-See **FIXME** for more details on how to do log searches.
+See **TBD** for more details on how to do log searches.
 
 - [AWS CloudWatch](https://us-east-1.console.aws.amazon.com/cloudwatch/home?region=us-east-1#logsV2:logs-insights)
   - [Prebuilt Dashboards / Queries](https://us-east-1.console.aws.amazon.com/cloudwatch/home?region=us-east-1#dashboards/dashboard/karabast-logs)
