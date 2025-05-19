@@ -1,5 +1,3 @@
-# AWS Getting Started
-
 This is a basic guide for how to use our AWS account and some tips for making it easy.
 
 ## Signing In
