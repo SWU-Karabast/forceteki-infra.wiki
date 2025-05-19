@@ -1,6 +1,6 @@
 # AWS Getting Started
 
-This is a basic guide for how to use our AWS account, some tips for making it easy, and a list of important resources.
+This is a basic guide for how to use our AWS account and some tips for making it easy.
 
 ## Signing In and Creating Bookmarks
 You will be given a username, password, and login link from the admins. **Always use the provided link for logging in, don't try to google "AWS Login".** The normal portal login doesn't work for us since we're using IAM Identity Center.
