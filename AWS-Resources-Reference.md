@@ -1,4 +1,9 @@
 # AWS Resources Reference
+This is a list of links to various important resources throughout our AWS subscription.
 
-## Service and Compute
-- [Backend Cluster](https://us-east-1.console.aws.amazon.com/ecs/v2/clusters/karabast-cluster/services/karabast-service/health?region=us-east-1#)
+### Backend Service
+- [Cluster](https://us-east-1.console.aws.amazon.com/ecs/v2/clusters/karabast-cluster/services/karabast-service/health?region=us-east-1#)
+- [CloudFormation Stack](https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/stackinfo?filteringText=&filteringStatus=active&viewNested=true&stackId=arn%3Aaws%3Acloudformation%3Aus-east-1%3A182399701650%3Astack%2FForcetekiInfraStack%2F49af9c50-fb91-11ef-a230-12440b058b15)
+
+### Frontend
+- [Amplify Service](https://us-east-1.console.aws.amazon.com/amplify/apps/d1evalct238xbm/overview?region=us-east-1)
