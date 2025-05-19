@@ -1,4 +1,4 @@
-# AWS Getting Started Guide
+# AWS Getting Started
 
 This is a basic guide for how to use our AWS account, some tips for making it easy, and a list of important resources.
 
