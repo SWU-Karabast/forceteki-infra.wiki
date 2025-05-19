@@ -23,7 +23,7 @@ For security, we use single-sign-on (SSO) for the AWS CLI. This means that you m
 
 1. Open our [IAM Identity Center resource](https://us-east-1.console.aws.amazon.com/singlesignon/home?region=us-east-1#/instances/72236a446b95077c/dashboard). There is information in the "Settings Summary" pane that you will need in the next step.
 
-2. Follow the instructions at this link under "Configure your profile with the aws configure sso wizard", getting the region and start URL values from #1 above: https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html#cli-configure-sso-configure
+2. Follow the instructions at this link under _"Configure your profile with the aws configure sso wizard"_, getting the region and start URL values from #1 above: https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sso.html#cli-configure-sso-configure
 
 ## Testing and Timing CDK
 Use the following steps to get basic confirmation that the infra repo is working.
