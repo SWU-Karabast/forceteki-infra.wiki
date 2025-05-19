@@ -8,4 +8,4 @@ Install the following tools on your system:
 - CDK CLI: `npm install -g aws-cdk` to install it globally
 
 ## Repos
-Clone the 
+Clone the https://github.com/[SWU-Karabast/forceteki](https://github.com/SWU-Karabast/forceteki)
