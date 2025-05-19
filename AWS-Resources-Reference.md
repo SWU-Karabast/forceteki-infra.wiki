@@ -1,4 +1,3 @@
-# AWS Resources Reference
 This is a list of links to various important resources throughout our AWS subscription.
 
 ### Backend Service
