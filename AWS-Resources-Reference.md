@@ -11,4 +11,7 @@ This is a list of links to various important resources throughout our AWS subscr
 
 ### Storage
 - [S3 Bucket](https://us-east-1.console.aws.amazon.com/s3/buckets/karabast-data?region=us-east-1&tab=objects&bucketType=general)
-  - asd
+  - `/cards`: card images
+  - `/data`: card data json files
+  - `/game`: various icons and in-game UI elements
+  - `/ui`: front-page UI elements such as banners
