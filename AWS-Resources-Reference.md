@@ -14,7 +14,7 @@ This is a list of links to various important resources throughout our AWS subscr
   - `/data`: card data json files
   - `/game`: various icons and in-game UI elements
   - `/ui`: front-page UI elements such as banners
-- [DynamoDB](https://us-east-1.console.aws.amazon.com/dynamodbv2/home?region=us-east-1#dashboard)
+- [DynamoDB](https://us-east-1.console.aws.amazon.com/dynamodbv2/home?region=us-east-1#table?name=KarabastGlobalTable)
 
 ### Logging
 See **TBD** for more details on how to do log searches.
