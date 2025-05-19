@@ -1,5 +1,8 @@
 This guide explains how to set up your environment and tools for deploying updates to Karabast.
 
+## AWS Access
+You must have admin access on the AWS account to be able to do these operations. Reach out to the project leads for details.
+
 ## Tools Installation
 Install the following tools on your system:
 - Node and npm utility
