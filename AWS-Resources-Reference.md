@@ -15,3 +15,4 @@ This is a list of links to various important resources throughout our AWS subscr
   - `/data`: card data json files
   - `/game`: various icons and in-game UI elements
   - `/ui`: front-page UI elements such as banners
+- [DynamoDB for User Data](https://us-east-1.console.aws.amazon.com/dynamodbv2/home?region=us-east-1#dashboard)
