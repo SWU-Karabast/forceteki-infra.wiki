@@ -8,4 +8,8 @@ The general process for deploying an update to the service is as follows:
 
 2. Set up tools and authorization for AWS on your machine: [[First‐Time Setup for Deployment]]
 
-3. Follow the steps for updating the service
+3. Follow the steps for updating the service: TBD
+
+For diagnosing problems with game logs or deployment, use the following:
+
+**TBD**
