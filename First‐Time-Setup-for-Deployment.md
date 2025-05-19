@@ -8,4 +8,6 @@ Install the following tools on your system:
 - CDK CLI: `npm install -g aws-cdk` to install it globally
 
 ## Repos
-Clone the https://github.com/[SWU-Karabast/forceteki](https://github.com/SWU-Karabast/forceteki)
+Clone the [forceteki](https://github.com/SWU-Karabast/forceteki) and [forceteki-infra](https://github.com/SWU-Karabast/forceteki-infra) repos.
+
+**IMPORTANT**: both repos must be in the same folder and the forceteki repo must be in a folder named "forceteki" so that the tools in the infra repo can find it.
